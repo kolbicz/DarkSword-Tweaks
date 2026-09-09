@@ -6,7 +6,9 @@
 >   as in-process Substrate hooks, for rootless and roothide jailbreaks on iOS and
 >   iPadOS 15 and newer.
 > - **[Cyanide](https://github.com/kolbicz/Cyanide)** — a DarkSword-based tweak runner
->   that ships these tweaks for devices without a jailbreak.
+>   that ships these tweaks for devices without a jailbreak. iPhone and iPad on
+>   iOS/iPadOS **17.0 – 18.7.1** or **26.0 – 26.0.1**; the iPhone 17 family (A19)
+>   and M5 iPads are not supported.
 >
 > The sources below are kept as-is for reference.
 
