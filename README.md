@@ -1,3 +1,15 @@
+> [!NOTE]
+> **This repository is archived and no longer maintained.** The tweaks it contains
+> now live in two active projects:
+>
+> - **[SBTweaker](https://github.com/kolbicz/SBTweaker)** — these tweaks reimplemented
+>   as in-process Substrate hooks, for rootless and roothide jailbreaks on iOS and
+>   iPadOS 15 and newer.
+> - **[Cyanide](https://github.com/kolbicz/Cyanide)** — a DarkSword-based tweak runner
+>   that ships these tweaks for devices without a jailbreak.
+>
+> The sources below are kept as-is for reference.
+
 # DarkSword / RemoteCall Tweaks
 
 This repository contains some iOS 18 **DarkSword / RemoteCall** tweaks I created for personal use.
